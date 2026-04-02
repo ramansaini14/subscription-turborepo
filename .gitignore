@@ -1,0 +1,47 @@
+# Dependencies
+node_modules
+
+# Build outputs
+dist
+build
+out
+.next
+.nuxt
+*.tsbuildinfo
+
+# Env & secrets (keep .env.example committed)
+.env
+.env.*
+!.env.example
+
+# Logs & debug
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test & coverage
+coverage
+.nyc_output
+
+# Caches
+.turbo
+.cache
+.parcel-cache
+.vite
+*.pem
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE / editor
+.idea
+*.swp
+*.swo
+*~
+
+# Optional local tooling
+.vercel
+.netlify

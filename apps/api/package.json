@@ -1,0 +1,33 @@
+{
+  "name": "api",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node --watch src/index.js",
+    "start": "node src/index.js",
+    "build": "node -e \"console.log('no build')\"",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "node -e \"console.log('no lint')\"",
+    "clean": "rm -rf coverage",
+    "stripe:seed-prices": "node scripts/create-stripe-prices.js",
+    "stripe:seed-prices:apply": "node scripts/create-stripe-prices.js --apply"
+  },
+  "dependencies": {
+    "@repo/config": "*",
+    "@repo/db": "*",
+    "@repo/types": "*",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.11.5",
+    "stripe": "^17.5.0",
+    "swagger-ui-express": "^5.0.1"
+  },
+  "devDependencies": {
+    "supertest": "^7.0.0",
+    "vitest": "^2.1.8"
+  }
+}

@@ -1,0 +1,18 @@
+# Dependencies
+node_modules
+
+# Env (never commit secrets)
+.env
+.env.*
+!.env.example
+
+# Build & caches
+dist
+.turbo
+.cache
+.vite
+coverage
+*.log
+
+# OS
+.DS_Store
